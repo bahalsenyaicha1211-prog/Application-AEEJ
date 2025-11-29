@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../Style/style.css">
+    <link rel="stylesheet" href="../Style/guideEtudiant.css">
+    <script src="../js/guideEtudiant.js" defer></script>
+    <title>La page d'Acceuil</title>
+</head>
+<body>
+    <header>
+    <div class="conteneur">
+      <div class="logo">
+        <img src="drapeau/AEEJ.png" alt="Logo AEEJ">
+      </div>
+
+      <div class="bouton-menu" id="bouton-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+        <p>Menu</p>
+      </div>
+
+      <nav id="menu-navigation">
+        <ul>
+          <li><a href="Accueil.html">Accueil</a></li>
+          <li><a href="Apropos.html">À propos</a></li>
+          <li><a href="GuideEtudiant.html">Guide étudiant</a></li>
+          <li><a href="bureau.html">Bureau</a></li>
+          <li><a href="Activites.html">Activités</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+    <main>
+        <!-- ====== RACCOURCIS / SERVICES CLÉS ====== -->
+    <section class="section" id="services">
+      <div class="container">
+        <h2>Accès rapide</h2>
+        <p class="lead">Les sujets les plus demandés par les étudiants.
+           Cliquez pour voir les guides détaillés.</p>
+        <div class="cards">
+          <!-- 🔁 Remplacez les href par vos pages/ancres -->
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-seedling"></i></div>
+            <h3>Intégration</h3>
+            <p>Premiers pas à Tunis: carte SIM, transport, santé, repères utiles.</p>
+            <a href="#guide-sejour" onclick="showContent('integration')">Ouvrir le guide →</a>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-passport"></i></div>
+            <h3>Séjour</h3>
+            <p>Renouvellement, première demande, documents nécessaires.</p>
+            <a href="#guide-sejour" onclick="showContent('sejour')">Démarches de séjour →</a>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-house"></i></div>
+            <h3>Logement</h3>
+            <p>Quartiers, loyers moyens, contrat, colocation, astuces.</p>
+            <a href="#guide-sejour" onclick="showContent('logement')">Trouver un logement →</a>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-coins"></i></div>
+            <h3>Finances</h3>
+            <p>Banques, transferts, bourses, dépenses à prévoir.</p>
+            <a href="#guide-sejour" onclick="showContent('finance')">Gerer son budget →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="guide-sejour">
+            <h1>Guide Étudiant</h1>
+            <p>« Les démarches ne sont pas compliquées du tout : l’association vous accompagnera à chaque étape — de l’arrivée en Tunisie à l’installation complète — en vous guidant dans toutes les formalités administratives, la recherche de logement, et en vous apportant un soutien personnalisé pour que vous puissiez vous concentrer sereinement sur vos études. »</p>
+
+            <p>« Cliquez sur les boutons ci-dessous pour découvrir l’idée qui se cache derrière chaque section. »</p>
+
+            <!-- BOUTONS -->
+            <div class="buttons">
+            <button onclick="showContent('integration')">Intégration</button>
+            <button onclick="showContent('sejour')">Séjour</button>
+            <button onclick="showContent('logement')">Logement</button>
+            <button onclick="showContent('finance')">Finance</button>
+            </div>
+
+            <!-- CONTENUS -->
+            <div id="integration" class="content">
+            <h2>Intégration</h2>
+            <p>Participez aux événements associatifs, découvrez la culture tunisienne, et nouez des liens avec d'autres étudiants étrangers et locaux.</p>
+            <article class="card">
+              <h3><i class="fa-solid fa-sim-card"></i> Dès l'arrivée</h3>
+              <ul>
+                <li>Prendre une <strong>carte SIM</strong> locale (TT, Ooredoo, Orange) et activer Internet.</li>
+                <li>Rejoindre les <strong>groupes WhatsApp/Facebook</strong> d'étudiants guinéens.</li>
+                <li>Localiser les <strong>services proches</strong> (hôpital, police, transports, ambassade/consulat).</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3><i class="fa-solid fa-building-columns"></i> Université & dossiers</h3>
+              <ul>
+                <li>Se présenter rapidement à l'<strong>établissement</strong> avec les pièces (inscription, présence).</li>
+                <li>Demander les <strong>attestations</strong> utiles (inscription, bourse, logement).</li>
+                <li>Lancer tôt la <strong>carte de séjour</strong> (au-delà de 3 mois de séjour).</li>
+              </ul>
+            </article>
+
+
+            <article class="card">
+              <h3><i class="fa-solid fa-people-group"></i> Vie sociale</h3>
+              <ul>
+              <li>Participer aux <strong>clubs/associations</strong> (culture, sport, bénévolat).</li>
+              <li>Découvrir la <strong>culture tunisienne</strong> (langue, coutumes, fêtes).</li>
+              <li>Éviter l'isolement : créer des liens avec locaux et étrangers.</li>
+              </ul>
+            </article>
+
+
+            <article class="card">
+              <h3><i class="fa-solid fa-house"></i> Logement malin</h3>
+              <ul>
+                <li>Privilégier la <strong>colocation</strong> pour réduire le coût.</li>
+                <li>Vérifier le <strong>contrat</strong> et l'état du logement avant signature.</li>
+                <li>Sites utiles : Tayara, Mubawab, groupes Facebook étudiants.</li>
+              </ul>
+              <div class="links">
+                <a class="link" href="https://www.tayara.tn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Tayara</a>
+                <a class="link" href="https://www.mubawab.tn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Mubawab</a>
+              </div>
+            </article>
+            </div>
+
+            <div id="sejour" class="content">
+            <h2>Carte Séjour</h2>
+            <h3>1. Pourquoi la carte de séjour est indispensable</h3>
+            <p>Obligatoire pour tout étudiant étranger séjournant plus de 3 mois en Tunisie. Permet de rester en toute légalité.</p>
+            <p>Accès aux services : banque, assurance santé, services universitaires.</p>
+            <p>Voyages & déplacements : facilite les voyages à l’étranger.</p>
+
+            <h3>2. Documents requis</h3>
+            <ul>
+                <li>Passeport avec cachet d’entrée + copies</li>
+                <li>Attestation d’inscription & de présence</li>
+                <li>Attestation de bourse ou reçu d’argent</li>
+                <li>Contrat de location ou attestation de résidence</li>
+                <li>2 à 5 photos d’identité</li>
+                <li>Timbres fiscaux (10DT) + quittance (75DT)</li>
+                <li>Carte consulaire (parfois demandée)</li>
+            </ul>
+            <p><strong>NB :</strong> tous les documents doivent être accompagnés de 2 photocopies.</p>
+
+            <h3>3. Durée & renouvellement</h3>
+            <p>Validité : 1 an, renouvelable chaque année avec tous les justificatifs.</p>
+            <p>Amende en cas de retard : 300DT + 40DT/semaine.</p>
+            </div>
+
+            <div id="logement" class="content">
+            <h2>Logement</h2>
+            <p>Vous pouvez trouver un logement via les groupes Facebook, les agences ou par bouche-à-oreille. Pensez à visiter avant de signer.</p>
+            <section class="section" id="logement-links">
+              <div class="container">
+                <h2>Sites & Ressources pour trouver un logement</h2>
+                <p class="lead">Voici une sélection de sites et groupes utiles pour chercher un appartement, une colocation ou une résidence étudiante en Tunisie.</p>
+
+                <div class="cards">
+                  <!-- Carte 1 -->
+                  <div class="card">
+                    <div class="icon"><i class="fa-solid fa-building"></i></div>
+                    <h3><a href="https://www.tayara.tn" target="_blank">Tayara.tn</a></h3>
+                    <p>Le site d’annonces le plus populaire en Tunisie. Tu y trouveras des appartements et colocations.</p>
+                  </div>
+
+                  <!-- Carte 2 -->
+                  <div class="card">
+                    <div class="icon"><i class="fa-solid fa-house"></i></div>
+                    <h3><a href="https://www.mubawab.tn" target="_blank">Mubawab.tn</a></h3>
+                    <p>Spécialisé dans l’immobilier : annonces fiables avec filtres par ville et budget.</p>
+                  </div>
+
+                  <!-- Carte 3 -->
+                  <div class="card">
+                    <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+                    <h3><a href="https://www.facebook.com/groups/176203822407536" target="_blank">Groupes Facebook</a></h3>
+                    <p>De nombreux groupes existent pour Tunis, Sousse, Monastir… Tape “Logement étudiants + ville” dans Facebook.</p>
+                  </div>
+
+                  <!-- Carte 4 -->
+                  <div class="card">
+                    <div class="icon"><i class="fa-solid fa-key"></i></div>
+                    <h3><a href="https://www.airbnb.fr" target="_blank">Airbnb</a></h3>
+                    <p>Idéal pour un logement temporaire en attendant une location longue durée.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            </div>
+
+            <div id="finance" class="content">
+            <h2>Gestion financière</h2>
+            <p>Ouvrir un compte bancaire local peut vous faciliter la vie.
+               Prévoyez un budget mensuel pour loyer, transport, repas, et extras.</p>
+            </article>
+              <h3><i class="fa-solid fa-wallet"></i> Budget type (mensuel)</h3>
+              <article class="card">
+                <ul>
+                  <li><strong>Loyer</strong> : 250–400 DT (selon ville / colocation).</li>
+                  <li><strong>Nourriture</strong> : 200–300 DT (cuisiner économise beaucoup).</li>
+                  <li><strong>Transport</strong> : 50–100 DT (bus/métro ≪ taxi).</li>
+                  <li><strong>Télécom/Internet</strong> : 30–50 DT.</li>
+                  <li><strong>Extras & imprévus</strong> : ~100 DT.</li>
+                </ul>
+            </article>
+
+
+              <article class="card">
+                <h3><i class="fa-solid fa-piggy-bank"></i> Bons réflexes</h3>
+                <ul>
+                  <li>Ouvrir un <strong>compte bancaire local</strong> (virements, paiements).</li>
+                  <li>Fixer un <strong>plafond hebdomadaire</strong> et suivre ses dépenses.</li>
+                  <li>Privilégier <strong>marchés et cuisine</strong> plutôt que restaurants.</li>
+                  <li>Partager <strong>abonnements</strong> (Internet, streaming) quand c'est possible.</li>
+                </ul>
+              </article>
+
+
+              <article class="card">
+                <h3><i class="fa-solid fa-triangle-exclamation"></i> À éviter</h3>
+                <ul>
+                <li>Dépenses impulsives en début de mois.</li>
+                <li>Oublier de prévoir un <strong>fonds d'urgence</strong>.</li>
+                <li>Signer sans lire un contrat (logement / job / achat).</li>
+                </ul>
+              </article>
+
+
+              <article class="card">
+                <h3><i class="fa-solid fa-scale-balanced"></i> Aides & transparence</h3>
+                <ul>
+                  <li>Se renseigner sur <strong>bourses</strong> et aides ponctuelles.</li>
+                  <li>Participer aux <strong>activités associatives</strong> (réductions, entraide).</li>
+                  <li>Privilégier les <strong>paiements traçables</strong> (reçus, virements).</li>
+                </ul>
+              </article>
+            </div>
+
+            <p>Ne vous inquiétez pas : vous serez accompagné(e) à chaque étape de votre arrivée et de votre installation en Tunisie. Dès l’aéroport, l’association vous guidera dans les démarches (visa, logement, carte de séjour…), pour que vous puissiez vous concentrer sur ce qui compte vraiment : vos études.</p>
+    </section> 
+    
+
+    </main>
+
+    <footer>
+       <div class="ConteneurPied"> 
+            <!--drapeaux-->
+            <div class="drapeau">
+                <ul>
+                  <li><img src="drapeau/Guinée.png">Guinée</a></li>
+                  <li><img src="drapeau/Mali.png">Mali</a></li>
+                  <li><img src="drapeau/Comores.png">Comores</a></li>
+                  <li><img src="drapeau/Tchad.png">Tchad</a></li>
+                  <li><img src="drapeau/Congo.png">Congo</a></li>
+                </ul>
+            </div>
+       
+       <!--Reseaux sociaux-->
+        <div class="Resaux-sociaux"> 
+            <!-- Facebook -->
+          <a href="#" class="social-icon facebook text-primary"> <i class="fab fa-facebook-f"></i></a>
+          <!-- WhatsApp -->
+          <a href="#" class="social-icon whatsapp text-success"><i class="fab fa-whatsapp"></i></a>
+
+          <!-- TikTok -->
+          <a href="#" class="social-icon tiktok text-dark"> <i class="fab fa-tiktok"></i></a>
+
+          <!-- Instagram -->
+          <a href="#" class="social-icon instagram text-danger"><i class="fab fa-instagram"></i></a>
+
+          <!-- Email -->
+          <a href="mailto:exemple@mail.com" class="social-icon mail text-danger"> <i class="fas fa-envelope"></i></a>
+
+        </div>
+     </div>  
+    </footer>
+</body>
+</html>

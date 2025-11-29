@@ -1,0 +1,52 @@
+/**
+ * Styles CSS pour le formulaire d'inscription AEEJ
+ * Compatible avec Tailwind CSS
+ */
+
+/* Styles pour la section principale - Compatible avec Tailwind */
+.principal {
+    /* Les styles sont maintenant gérés par Tailwind dans le HTML */
+    /* Ce fichier peut être utilisé pour des styles personnalisés supplémentaires */
+}
+
+/* Animation pour les champs en focus */
+input:focus,
+select:focus {
+    outline: none;
+}
+
+/* Styles personnalisés pour les messages d'erreur */
+.message-erreur {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Amélioration de l'accessibilité pour les champs désactivés */
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Styles pour les transitions fluides */
+input,
+select,
+button {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Responsive : Ajustements pour très petits écrans */
+@media (max-width: 640px) {
+    .principal {
+        padding: 1rem;
+    }
+}

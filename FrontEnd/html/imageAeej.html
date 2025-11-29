@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>les images pour l'AEEJ</title>
+        <link rel="stylesheet" href="../Style/ImageAeej.css">
+        <link rel="stylesheet" href="../Style/style.css">
+        <script src="../js/style.js"defer></script>
+        <script src="../js/ImageAEEJ.js"></script>
+        
+    </head>
+    <body>
+
+
+      <header>
+    <div class="conteneur">
+      <div class="logo">
+        <img src="drapeau/AEEJ.png" alt="Logo AEEJ"> 
+         
+        </div>
+
+      <div class="bouton-menu" id="bouton-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+        <p>Menu</p>
+      </div>
+
+      <nav id="menu-navigation">
+        <ul>
+          <li><a href="Accueil.html">Accueil</a></li>
+          <li><a href="Apropos.html">À propos</a></li>
+          <li><a href="GuideEtudiant.html">Guide étudiant</a></li>
+          <li><a href="bureau.html">Bureau</a></li>
+          <li><a href="Activites.html">Activités</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+        <!-- ====== GALERIE AVEC CATÉGORIES ====== -->
+    <section id="galerie">
+      <div class="container">
+        <h2>Galerie photos</h2>
+        <p>Revivez les meilleurs moments de l'AEEJ.</p>
+
+        <!-- 🔘 Boutons de filtre -->
+        <div class="filter-buttons">
+          <button class="active" data-filter="all">Tout</button>
+          <button data-filter="evenement">Événements</button>
+          <button data-filter="formation">Formations</button>
+          <button data-filter="sortie">Sorties</button>
+          <button data-filter="sport">Sport</button>
+
+        </div>
+
+        <!-- 🖼️ Conteneur de la galerie -->
+        <div class="gallery">
+          <!-- Chaque image a une classe correspondant à sa catégorie -->
+          <div class="item evenement">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\act1.jpg" alt="Cérémonie d'accueil">
+          </div>
+          <div class="item evenement">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\act2.jpg" alt="Journée culturelle guinéenne">
+          </div>
+          <div class="item formation">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\act3.jpg" alt="Atelier de formation">
+          </div>
+          <div class="item sortie">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\act4.jpg" alt="Sortie entre membres">
+          </div>
+          <div class="item formation">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\act5.jpg" alt="Session de formation en ligne">
+          </div>
+          <div class="item sortie">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\act6.jpg" alt="Pique-nique de fin d'année">
+          <div class="item sport">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\act7.jpg" alt="Match amical"></div>
+          <div class="item sport">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\foot.jpg" alt="Match amicalE"></div>
+          <div class="item sport">
+            <img src="c:\Users\HP\Desktop\Mahfouz\mon site\foot2.jpg" alt="Match amicalES"></div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 🕶️ Fenêtre Lightbox (cachée au départ) -->
+    <div id="lightbox">
+      <span class="close">&times;</span>
+      <img class="lightbox-content" id="lightbox-img" alt="">
+      <div id="caption"></div>
+    </div>
+
+    <footer>
+        <div class="ConteneurPied"> 
+            <!--drapeaux-->
+            <h2>Nos communautées</h2>
+            <div class="drapeau">
+                
+                <ul>
+                  <li><img src="drapeau/Guinée.png">Guinée</a></li>
+                  <li><img src="drapeau/Mali.png">Mali</a></li>
+                  <li><img src="drapeau/Comores.png">Comores</a></li>
+                  <li><img src="drapeau/Tchad.png">Tchad</a></li>
+                  <li><img src="drapeau/Congo.png">Congo</a></li>
+                </ul>
+            </div>
+       
+            <!--Reseaux sociaux-->
+            <h2>Suivez-nous sur</h2> 
+            <div class="Resaux-sociaux">
+                
+                <!-- Facebook -->
+                <a href="#" class="social-icon facebook text-primary"> <i class="fab fa-facebook-f"></i> 
+                </a>
+                <!-- WhatsApp -->
+                <a href="#" class="social-icon whatsapp text-success">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+                <!-- TikTok -->
+                <a href="#" class="social-icon tiktok text-dark">
+                  <i class="fab fa-tiktok"></i>
+                </a>
+                <!-- Instagram -->
+                <a href="#" class="social-icon instagram text-danger">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <!-- Email -->
+                <a href="mailto:exemple@mail.com" class="social-icon mail text-danger"><i class="fas fa-envelope"></i></a>
+
+            </div>
+        </div> 
+
+        <div class="droit-reserver">
+            <p>© 2025 AEEJ — Tous droits réservés</p>
+        </div>   
+    </footer>
+
+    </body> 
+</html>
+
+
+
+
+
